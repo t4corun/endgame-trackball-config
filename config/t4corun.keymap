@@ -158,6 +158,7 @@
         snipe {
             layers = <LAYER_SNIPE>;
             input-processors =  <&zip_bistable_snipe_scaler>,
+                                <&zip_bistable_twist_scaler>,
                                 <&zip_rotate_pointer>,
                                 <&zip_scroll_accel>,
                                 <&esb_ip>,
