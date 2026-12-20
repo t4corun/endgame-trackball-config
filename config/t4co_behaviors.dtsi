@@ -39,7 +39,7 @@
  * 
  */
 &sens {
-    step = <100>
+    step = <100>;
     min-step = <3>;
     max-step = <8>;
 };
