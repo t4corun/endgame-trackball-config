@@ -39,13 +39,13 @@
  * 
  */
 &sens {
-    step = <100>;
-    min-step = <3>;
+    step = <125>
+    min-step = <2>;
     max-step = <8>;
 };
 
 &scrlsens {
-    step = <100>;
+    step = <125>;
     min-step = <6>;
     max-step = <8>;
 };
